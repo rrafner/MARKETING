@@ -1,0 +1,16 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Construir na praia não é igual construir na cidade. 🌊\n\nA maresia enferruja, o sol castiga e a chuva não perdoa. Quem ignora o clima no projeto paga depois — em manutenção e, no aluguel por temporada, em diárias perdidas.\n\nO que faz diferença:\n🌬️ Ventilação cruzada\n☂️ Beirais e sombreamento\n🔩 Materiais próprios para maresia\n🏡 Varandas protegidas\n\nVai construir no litoral sul da Bahia? Me chama no direct. 👇\n\n#arquitetura #arquiteturatropical #casadepraia #barragrande #ilheus #suldabahia #aluguelportemporada #projetoarquitetonico",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-16_04-arquitetura-para-a-costa/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-16_04-arquitetura-para-a-costa/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-16_04-arquitetura-para-a-costa/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-16_04-arquitetura-para-a-costa/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-16_04-arquitetura-para-a-costa/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-16_04-arquitetura-para-a-costa/06.jpg"
+  ]
+ }
+}

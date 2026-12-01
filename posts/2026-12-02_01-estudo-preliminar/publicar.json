@@ -1,0 +1,17 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Antes de pagar pelo projeto completo, você sabe quanto o seu terreno pode render? 🏗️\n\nMuita gente começa o projeto sem conhecer o potencial do terreno — e descobre tarde demais que o desenho não cabe na legislação ou não fecha a conta do investimento.\n\nO estudo preliminar resolve isso logo no início:\n📐 Mancha de ocupação\n📊 Potencial construtivo\n🏠 Número de unidades\n💰 VGV estimado\n\nTudo por menos de 1% do valor do seu empreendimento — para você decidir com segurança se vale seguir.\n\nQuer saber quanto fica para o seu terreno? Peça seu orçamento no direct.\n\nTem um terreno em Ilhéus, Barra Grande ou no sul da Bahia? Me mande a localização no direct. 👇\n\n#arquitetura #barragrande #ilheus #sulDaBahia #investimentoimobiliario #empreendimento #condominio #arquiteturaresidencial #VGV",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-02_01-estudo-preliminar/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-02_01-estudo-preliminar/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-02_01-estudo-preliminar/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-02_01-estudo-preliminar/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-02_01-estudo-preliminar/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-02_01-estudo-preliminar/06.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-02_01-estudo-preliminar/07.jpg"
+  ]
+ }
+}

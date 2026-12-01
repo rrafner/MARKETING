@@ -1,0 +1,20 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Do terreno vazio ao empreendimento pronto para a obra: são 4 etapas. 📐\n\n1️⃣ Estudo preliminar — o que o terreno permite e quanto pode render\n2️⃣ Anteprojeto — implantação, plantas e volumes em 3D\n3️⃣ Projeto legal — aprovação na prefeitura e órgãos\n4️⃣ Projeto executivo — os detalhes que evitam improviso na obra\n\nPular etapas parece economia, mas costuma sair caro.\n\nEm que etapa está o seu terreno? Me conta no direct. 👇\n\n#arquitetura #projetoarquitetonico #barragrande #ilheus #suldabahia #empreendimento #investimentoimobiliario #condominio",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-08_03-do-terreno-ao-empreendimento/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-08_03-do-terreno-ao-empreendimento/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-08_03-do-terreno-ao-empreendimento/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-08_03-do-terreno-ao-empreendimento/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-08_03-do-terreno-ao-empreendimento/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-08_03-do-terreno-ao-empreendimento/06.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-08_03-do-terreno-ao-empreendimento/07.jpg"
+  ],
+  "collaborators": [
+   "rredificar"
+  ]
+ }
+}

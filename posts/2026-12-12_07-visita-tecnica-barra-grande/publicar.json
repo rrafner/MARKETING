@@ -1,0 +1,20 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Um dia de visita técnica em Barra Grande. 🚤\n\nLancha, estrada de terra, maresia — chegar até a obra faz parte da rotina de quem projeta no sul da Bahia. E é justamente estar presente que garante que o que foi desenhado vire realidade.\n\nNa obra, conferimos cada detalhe: estrutura, acabamentos e, claro, o enquadramento da vista.\n\nVai construir em Barra Grande? Me chama no direct. 👇\n\n#arquitetura #visitatecnica #barragrande #peninsuladamarau #suldabahia #obra #acompanhamentodeobra #arquiteturatropical",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-12_07-visita-tecnica-barra-grande/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-12_07-visita-tecnica-barra-grande/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-12_07-visita-tecnica-barra-grande/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-12_07-visita-tecnica-barra-grande/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-12_07-visita-tecnica-barra-grande/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-12_07-visita-tecnica-barra-grande/06.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-12_07-visita-tecnica-barra-grande/07.jpg"
+  ],
+  "collaborators": [
+   "rredificar"
+  ]
+ }
+}

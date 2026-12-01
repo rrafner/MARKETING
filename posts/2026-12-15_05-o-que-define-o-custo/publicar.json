@@ -1,0 +1,20 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Por que duas obras do mesmo tamanho podem custar tão diferente? 💰\n\nO que mais pesa:\n🔹 Padrão de acabamento\n🔹 Complexidade da forma\n🔹 Topografia, solo e acesso do terreno\n🔹 Logística de material e mão de obra\n\nE os erros que mais encarecem: começar sem projeto completo, mudar de ideia no meio da obra e ignorar a logística local — algo que pesa muito em vilas como Barra Grande.\n\nDecida no projeto, economize na obra.\n\nQuer saber quanto custa o seu empreendimento? Peça seu orçamento no direct. 👇\n\n#arquitetura #custodeobra #barragrande #ilheus #suldabahia #investimentoimobiliario #construcao #projetoarquitetonico",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-15_05-o-que-define-o-custo/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-15_05-o-que-define-o-custo/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-15_05-o-que-define-o-custo/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-15_05-o-que-define-o-custo/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-15_05-o-que-define-o-custo/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-15_05-o-que-define-o-custo/06.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-15_05-o-que-define-o-custo/07.jpg"
+  ],
+  "collaborators": [
+   "rredificar"
+  ]
+ }
+}

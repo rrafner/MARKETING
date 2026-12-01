@@ -1,0 +1,16 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Mora em Minas, São Paulo ou fora do país e tem um terreno no sul da Bahia? Dá para construir sem estar aqui. 🌴\n\nO segredo é o processo: estudo do terreno antes de tudo, projeto em etapas curtas, reuniões online e visualização em 3D para você aprovar cada fase com segurança.\n\nCom a metodologia ágil, você acompanha a evolução de perto — mesmo estando longe — e os ajustes acontecem cedo, quando custam menos.\n\nTem um terreno em Ilhéus ou Barra Grande? Me chama no direct. 👇\n\n#arquitetura #barragrande #ilheus #suldabahia #investimentoimobiliario #construcao #projetoarquitetonico #metodologiaagil",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-09_02-construir-morando-longe/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-09_02-construir-morando-longe/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-09_02-construir-morando-longe/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-09_02-construir-morando-longe/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-09_02-construir-morando-longe/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-09_02-construir-morando-longe/06.jpg"
+  ]
+ }
+}

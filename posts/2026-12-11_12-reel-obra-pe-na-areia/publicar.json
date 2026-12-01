@@ -1,0 +1,13 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_video_post",
+ "params": {
+  "caption": "Uma obra pé na areia em Barra Grande. 🌊\n\nEquipe em campo, acabamentos, cobertura em madeira e uma varanda virada pro mar. Acompanhar de perto é o que garante que o projeto saia do papel do jeito certo.\n\nQuase lá. 👀\n\nVai construir no litoral? Me chama no direct. 👇\n\n#arquitetura #obra #acompanhamentodeobra #barragrande #casadepraia #suldabahia #arquiteturatropical #construcao",
+  "video_url": "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-11_12-reel-obra-pe-na-areia/reel.mp4",
+  "share_to_feed": true,
+  "collaborators": [
+   "rredificar"
+  ]
+ }
+}

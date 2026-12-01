@@ -1,0 +1,17 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "O sul da Bahia não é um cenário — é o ponto de partida. 🌴\n\nAntes de desenhar, a gente sente o lugar: a mata, o mar, o vento, o sol de cada hora do dia. É isso que transforma um terreno em um projeto que faz sentido para quem vai viver (ou investir) aqui.\n\nSombra, brisa e vista. O luxo do litoral é simples — quando o projeto respeita o lugar.\n\nSeu terreno tem uma vista assim? Me chama no direct. 👇\n\n#arquitetura #lifestyle #suldabahia #barragrande #ilheus #itacare #arquiteturatropical #casadepraia",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-05_06-lifestyle-sul-da-bahia/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-05_06-lifestyle-sul-da-bahia/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-05_06-lifestyle-sul-da-bahia/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-05_06-lifestyle-sul-da-bahia/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-05_06-lifestyle-sul-da-bahia/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-05_06-lifestyle-sul-da-bahia/06.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-05_06-lifestyle-sul-da-bahia/07.jpg"
+  ]
+ }
+}

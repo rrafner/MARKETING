@@ -1,0 +1,20 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Diário de obra: do alicerce ao telhado. 🧱\n\nFundação, alvenaria, cobertura — cada etapa tem seus pontos críticos, e é no acompanhamento que o projeto se protege de improvisos.\n\nArraste para ver a evolução 👉\n\nVai construir? Acompanhe a sua obra com quem projetou. Me chama no direct.\n\n#arquitetura #diariodeobra #acompanhamentodeobra #obra #construcao #suldabahia #ilheus #projetoarquitetonico",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-18_08-diario-de-obra/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-18_08-diario-de-obra/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-18_08-diario-de-obra/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-18_08-diario-de-obra/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-18_08-diario-de-obra/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-18_08-diario-de-obra/06.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-18_08-diario-de-obra/07.jpg"
+  ],
+  "collaborators": [
+   "rredificar"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_video_post",
+ "params": {
+  "caption": "Acompanha: esse terreno vai virar casa. 🧱\n\nGabarito, fundação, alvenaria e estrutura de madeira — cada etapa com acompanhamento técnico.\n\nPróximo capítulo em breve. Ativa o sininho pra não perder. 🔔\n\nVai construir? Me chama no direct. 👇\n\n#arquitetura #diariodeobra #obra #construcao #acompanhamentodeobra #suldabahia #projetoarquitetonico #casanova",
+  "video_url": "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-04_13-reel-do-terreno-a-estrutura/reel.mp4",
+  "share_to_feed": true,
+  "collaborators": [
+   "rredificar"
+  ]
+ }
+}

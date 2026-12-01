@@ -1,0 +1,10 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_video_post",
+ "params": {
+  "caption": "POV: meu escritório é o sul da Bahia. 🌴\n\nLancha, praia, terreno, estrutura, cobertura… e no fim do dia, o mar.\n\nProjetar onde a gente vive muda tudo. Tem um terreno em Ilhéus, Barra Grande ou na Península de Maraú? Me chama no direct. 👇\n\n#arquitetura #vidadearquiteto #lifestyle #suldabahia #barragrande #peninsuladamarau #obra #arquiteturatropical",
+  "video_url": "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-07_10-reel-takes-curtos/reel.mp4",
+  "share_to_feed": true
+ }
+}

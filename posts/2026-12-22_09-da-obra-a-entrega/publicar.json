@@ -1,0 +1,20 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_carousel_post",
+ "params": {
+  "caption": "Da alvenaria à varanda. 🏡\n\nToda casa começa como um esqueleto de tijolo e madeira — e termina com varanda na sombra, brisa entrando e gente feliz na entrega.\n\nArraste para ver o antes e depois 👉\n\nQual é o próximo projeto a sair do papel? Me chama no direct.\n\n#arquitetura #antesedepois #obra #casadepraia #suldabahia #barragrande #arquiteturatropical #projetoarquitetonico",
+  "image_urls": [
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-22_09-da-obra-a-entrega/01.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-22_09-da-obra-a-entrega/02.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-22_09-da-obra-a-entrega/03.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-22_09-da-obra-a-entrega/04.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-22_09-da-obra-a-entrega/05.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-22_09-da-obra-a-entrega/06.jpg",
+   "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-22_09-da-obra-a-entrega/07.jpg"
+  ],
+  "collaborators": [
+   "rredificar"
+  ]
+ }
+}

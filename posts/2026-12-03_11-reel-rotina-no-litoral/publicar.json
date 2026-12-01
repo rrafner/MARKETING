@@ -1,0 +1,10 @@
+{
+ "connector": "instagram",
+ "account": "17841401034858910",
+ "action": "create_video_post",
+ "params": {
+  "caption": "POV: a reunião de obra é do outro lado da baía. 🚤\n\nMochila, protetor e projeto. Ser arquiteto no sul da Bahia é isso: atravessar de lancha, caminhar na areia e sentir o lugar antes de desenhar.\n\nÉ aqui que os projetos nascem. 🌴\n\nTem um terreno em Barra Grande, Ilhéus ou na Península de Maraú? Me chama no direct. 👇\n\n#arquitetura #vidadearquiteto #lifestyle #suldabahia #barragrande #peninsuladamarau #ilheus #arquiteturatropical",
+  "video_url": "https://raw.githubusercontent.com/rrafner/marketing/main/posts/2026-12-03_11-reel-rotina-no-litoral/reel.mp4",
+  "share_to_feed": true
+ }
+}
