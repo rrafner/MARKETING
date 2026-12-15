@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="base.css" />
+<style>
+#s1 .hook{position:absolute;left:70px;right:70px;top:640px;color:#fff}
+#s1 .hook .k{font-size:30px;letter-spacing:.14em;font-weight:700;color:var(--gold)}
+#s1 .hook h1{font-family:Corm,serif;font-weight:600;font-size:92px;line-height:1.02;margin-top:18px}
+#s1 .hook p{font-size:38px;margin-top:26px;opacity:.9}
+.panel{position:absolute;left:70px;right:70px;top:300px}
+.panel h2{font-family:Corm,serif;font-weight:600;font-size:66px;line-height:1.05;color:var(--green)}
+.panel .src{font-size:28px;color:#5E6A64;margin-top:12px}
+.tier{margin-top:24px;background:#fff;border-radius:24px;padding:22px 34px;box-shadow:0 20px 60px rgba(31,77,58,.10)}
+.tier .top{display:flex;justify-content:space-between;align-items:baseline}
+.tier .l{font-size:34px;font-weight:500}
+.tier .v{font-family:Corm,serif;font-weight:600;font-size:60px;color:var(--green)}
+.tier .bar{height:16px;border-radius:8px;background:#E8E2D4;margin-top:18px;overflow:hidden}
+.tier .bar i{display:block;height:100%;border-radius:8px;width:0}
+.row{display:flex;align-items:center;gap:16px;margin-top:12px}
+.row .lab{width:400px;font-size:28px;line-height:1.15}
+.row .track{flex:1;height:36px;background:#E8E2D4;border-radius:10px;overflow:hidden}
+.row .track i{display:block;height:100%;width:0;background:var(--green);border-radius:10px}
+.row .pct{width:190px;text-align:right;font-size:28px;font-weight:700;color:var(--green)}
+.row.hl .track i{background:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
+.chip{background:var(--green);color:#fff;font-size:32px;font-weight:500;padding:18px 28px;border-radius:999px}
+.warn{margin-top:30px;font-family:Corm,serif;font-weight:600;font-size:54px;line-height:1.1;color:var(--red)}
+#s5 .q{position:absolute;left:70px;right:70px;top:440px;text-align:center}
+#s5 .q h2{font-family:Corm,serif;font-weight:600;font-size:88px;line-height:1.05;color:var(--green)}
+#s5 .cta{margin:50px auto 0;display:inline-block;background:var(--green);color:#fff;font-size:44px;font-weight:700;padding:30px 54px;border-radius:999px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="26" data-width="1080" data-height="1920">
+
+<audio id="music" class="clip" data-start="0" data-duration="26" data-volume="0.75" data-fade-in="0.5" data-fade-out="2" src="assets/music_waves.mp3"></audio>
+
+<!-- S1 hook 0-4 -->
+<div id="s1" class="scene clip" data-start="0" data-duration="4.2">
+  <img class="bg" id="s1bg" src="assets/t_drone.jpg" alt="">
+  <div class="shade"></div>
+  <div class="brand light"><img src="assets/avatar.jpg" alt=""><div><div class="n">Renan Rafner <svg width="28" height="28" viewBox="0 0 24 24"><path fill="#0095F6" d="M12 1.5l2.4 1.8 3 .1 1 2.8 2.4 1.8-.9 2.9.9 2.9-2.4 1.8-1 2.8-3 .1L12 22.5l-2.4-1.8-3-.1-1-2.8-2.4-1.8.9-2.9-.9-2.9 2.4-1.8 1-2.8 3-.1z"/><path d="M7.5 12.2l3 3 6-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="h">@rafnerarquitetura</div></div></div>
+  <div class="hook"><div class="k" id="s1k">CUSTO DE OBRA</div><h1 id="s1h">Quanto custa construir 120 m² em Barra Grande?</h1><p id="s1p">Etapa por etapa, sem chute.</p></div>
+  <div class="disc light">Valores simulados para uma obra com base no CUB. Devem ser analisados por profissional competente.</div>
+</div>
+
+<!-- S2 tiers 4-10.5 -->
+<div id="s2" class="scene clip" data-start="4.2" data-duration="6.4">
+  <img class="strip" id="s2st" src="assets/t_praia.jpg" alt="">
+  <div class="panel">
+    <h2 id="s2h">A mesma casa, três padrões</h2>
+    <div class="src">120 m² × CUB R-1 Sinduscon-BA, out/2026</div>
+    <div class="tier" id="t1"><div class="top"><span class="l">Padrão baixo</span><span class="v">≈ R$ <span id="n1">0</span> mil</span></div><div class="bar"><i id="b1" style="background:#7FA39A"></i></div></div>
+    <div class="tier" id="t2"><div class="top"><span class="l">Padrão normal</span><span class="v">≈ R$ <span id="n2">0</span> mil</span></div><div class="bar"><i id="b2" style="background:var(--gold)"></i></div></div>
+    <div class="tier" id="t3"><div class="top"><span class="l">Padrão alto</span><span class="v">≈ R$ <span id="n3">0</span> mil</span></div><div class="bar"><i id="b3" style="background:var(--green)"></i></div></div>
+  </div>
+  <div class="disc">Valores simulados para uma obra com base no CUB. Devem ser analisados por profissional competente.</div>
+</div>
+
+<!-- S3 stages 10.6-17.6 -->
+<div id="s3" class="scene clip" data-start="10.6" data-duration="7">
+  <img class="strip" id="s3st" src="assets/j_telhado.jpg" alt="">
+  <div class="panel">
+    <h2 id="s3h">Pra onde vai o dinheiro</h2>
+    <div class="src">Padrão normal · ≈ R$ 329 mil · rateio ilustrativo</div>
+    <div style="margin-top:30px">
+      <div class="row"><div class="lab">Estrutura e alvenaria</div><div class="track"><i data-w="100"></i></div><div class="pct">28% · 92 mil</div></div>
+      <div class="row hl"><div class="lab">Revestimentos e pisos</div><div class="track"><i data-w="64"></i></div><div class="pct">18% · 59 mil</div></div>
+      <div class="row"><div class="lab">Instalações</div><div class="track"><i data-w="43"></i></div><div class="pct">12% · 39 mil</div></div>
+      <div class="row"><div class="lab">Cobertura de telhas ou impermeabilizada</div><div class="track"><i data-w="36"></i></div><div class="pct">10% · 33 mil</div></div>
+      <div class="row hl"><div class="lab">Esquadrias e vidros</div><div class="track"><i data-w="36"></i></div><div class="pct">10% · 33 mil</div></div>
+      <div class="row hl"><div class="lab">Louças, metais e bancadas</div><div class="track"><i data-w="29"></i></div><div class="pct">8% · 26 mil</div></div>
+      <div class="row"><div class="lab">Pintura</div><div class="track"><i data-w="25"></i></div><div class="pct">7% · 23 mil</div></div>
+      <div class="row"><div class="lab">Outros e entrega</div><div class="track"><i data-w="25"></i></div><div class="pct">7% · 23 mil</div></div>
+    </div>
+    <div class="warn" id="s3w">Acabamento pesa mais que a estrutura.</div>
+  </div>
+  <div class="disc">Valores simulados para uma obra com base no CUB. Devem ser analisados por profissional competente.</div>
+</div>
+
+<!-- S4 not included 17.6-22 -->
+<div id="s4" class="scene clip" data-start="17.6" data-duration="4.6">
+  <img class="strip" id="s4st" src="assets/i_trena.jpg" alt="">
+  <div class="panel">
+    <h2 id="s4h">O CUB não é o custo final.</h2>
+    <div class="src">Ficam de fora:</div>
+    <div class="chips">
+      <span class="chip">Fundação</span><span class="chip">Projetos e taxas</span><span class="chip">Muro e área externa</span><span class="chip">Piscina</span><span class="chip">Marcenaria</span><span class="chip">Ar-condicionado</span>
+    </div>
+    <div class="warn" id="s4w" style="color:var(--green)">E no litoral ainda entram logística e salitre.</div>
+  </div>
+  <div class="disc">Valores simulados para uma obra com base no CUB. Devem ser analisados por profissional competente.</div>
+</div>
+
+<!-- S5 CTA 22.2-26 -->
+<div id="s5" class="scene clip" data-start="22.2" data-duration="3.8">
+  <img class="strip" id="s5st" src="assets/t_varanda.jpg" alt="">
+  <div class="brand dark" style="left:50%;transform:translateX(-50%)"><img src="assets/avatar.jpg" alt=""><div><div class="n">Renan Rafner</div><div class="h">@rafnerarquitetura</div></div></div>
+  <div class="q"><h2 id="s5h">Seu terreno tem quantos m²?</h2><div class="cta" id="s5c">Envie PROJETO no direct</div></div>
+  <div class="end-sign" id="s5s"><div class="g">Deus é bom!</div><div class="h">@rafnerarquitetura</div></div>
+  <div class="disc">Valores simulados para uma obra com base no CUB. Devem ser analisados por profissional competente.</div>
+</div>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+// S1
+tl.fromTo("#s1bg",{scale:1.15},{scale:1.0,duration:4.2,ease:"none"},0);
+tl.fromTo("#s1k",{opacity:0,y:20},{opacity:1,y:0,duration:.4},0.2);
+tl.fromTo("#s1h",{opacity:0,y:40},{opacity:1,y:0,duration:.6,ease:"power3.out"},0.35);
+tl.fromTo("#s1p",{opacity:0},{opacity:1,duration:.4},1.2);
+// S2
+const T2=4.2;
+tl.fromTo("#s2h",{opacity:0,y:30},{opacity:1,y:0,duration:.5},T2+0.1);
+[["#t1","#b1","#n1",281,69],["#t2","#b2","#n2",329,81],["#t3","#b3","#n3",404,100]].forEach(([t,b,n,val,w],i)=>{
+  const s=T2+0.6+i*0.8;
+  tl.fromTo(t,{opacity:0,x:-60},{opacity:1,x:0,duration:.45,ease:"power3.out"},s);
+  tl.fromTo(b,{width:"0%"},{width:w+"%",duration:1.1,ease:"power2.out"},s+.2);
+  const o={v:0};
+  tl.to(o,{v:val,duration:1.1,ease:"power2.out",onUpdate:()=>{document.querySelector(n).textContent=Math.round(o.v)}},s+.2);
+});
+// S3
+const T3=10.6;
+tl.fromTo("#s3h",{opacity:0,y:30},{opacity:1,y:0,duration:.5},T3+0.1);
+document.querySelectorAll("#s3 .row").forEach((r,i)=>{
+  const s=T3+0.5+i*0.35;
+  tl.fromTo(r,{opacity:0,x:-40},{opacity:1,x:0,duration:.35},s);
+  const bar=r.querySelector("i");
+  tl.fromTo(bar,{width:"0%"},{width:bar.dataset.w+"%",duration:.8,ease:"power2.out"},s+.1);
+});
+tl.fromTo("#s3w",{opacity:0,scale:.92},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},T3+4.0);
+// S4
+const T4=17.6;
+tl.fromTo("#s4h",{opacity:0,y:30},{opacity:1,y:0,duration:.5},T4+0.1);
+document.querySelectorAll("#s4 .chip").forEach((c,i)=>{
+  tl.fromTo(c,{opacity:0,scale:.6},{opacity:1,scale:1,duration:.35,ease:"back.out(2.5)"},T4+0.7+i*0.25);
+});
+tl.fromTo("#s4w",{opacity:0,y:20},{opacity:1,y:0,duration:.5},T4+2.2);
+// S5
+const T5=22.2;
+tl.fromTo("#s5h",{opacity:0,y:40},{opacity:1,y:0,duration:.6,ease:"power3.out"},T5+0.1);
+tl.fromTo("#s5c",{opacity:0,scale:.85},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},T5+0.7);
+tl.fromTo("#s5s",{opacity:0},{opacity:1,duration:.5},T5+1.2);
+["#s2st","#s3st","#s4st","#s5st"].forEach((id,i)=>{const st=[4.2,10.6,17.6,22.2][i];tl.fromTo(id,{scale:1.08},{scale:1,duration:4,ease:"none"},st);});
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
